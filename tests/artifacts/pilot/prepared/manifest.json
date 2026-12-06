@@ -1,0 +1,677 @@
+{
+  "schema_version": 1,
+  "config": {
+    "experiment": {
+      "name": "context-integrity",
+      "mode": "pilot",
+      "seeds": [
+        17
+      ],
+      "conditions": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    "data": {
+      "seed": 20261205,
+      "n_train": 600,
+      "n_dev": 60,
+      "n_test_id": 60,
+      "n_test_ood_template": 60,
+      "n_test_ood_length": 60,
+      "examples_per_tutorial": 16
+    },
+    "model": {
+      "backend": "hf",
+      "name": "HuggingFaceTB/SmolLM2-360M",
+      "revision": "f8027fd0eaeea54caa13c31d31b9fdc459c38b49",
+      "context_length": 256,
+      "hidden_size": 64,
+      "num_hidden_layers": 2,
+      "num_attention_heads": 4,
+      "lora": {
+        "enabled": true,
+        "r": 16,
+        "alpha": 32,
+        "dropout": 0.0,
+        "target_modules": [
+          "q_proj",
+          "k_proj",
+          "v_proj",
+          "o_proj",
+          "gate_proj",
+          "up_proj",
+          "down_proj"
+        ]
+      }
+    },
+    "training": {
+      "epochs": 1,
+      "batch_size": 2,
+      "gradient_accumulation_steps": 8,
+      "learning_rate": 0.0002,
+      "weight_decay": 0.01,
+      "warmup_ratio": 0.1,
+      "max_grad_norm": 1.0,
+      "device": "cuda",
+      "precision": "auto",
+      "checkpoint_every": 20,
+      "eval_every": 0,
+      "seed": 17,
+      "threads": 4
+    },
+    "evaluation": {
+      "max_new_tokens": 256,
+      "batch_size": 1,
+      "bootstrap_samples": 500,
+      "splits": [
+        "dev"
+      ]
+    },
+    "output": {
+      "root": "/content/drive/MyDrive/ContextIntegrity/experiments/pilot"
+    }
+  },
+  "config_hash": "1624d3626c0c9f8e00a0196a9c07c8ae13ea815cc7b932fb17f255e251532899",
+  "requested_config_hash": "1624d3626c0c9f8e00a0196a9c07c8ae13ea815cc7b932fb17f255e251532899",
+  "mode": "pilot",
+  "dataset_fingerprint": "4430f4c4b4f8717c45d7918d23d524d7cd013841ed6780d32056a67878c08ce0",
+  "context_length": 256,
+  "tokenizer": {
+    "name": "HuggingFaceTB/SmolLM2-360M",
+    "vocab_size": 49152,
+    "pad_token_id": 0,
+    "bos_token_id": 0,
+    "eos_token_id": 0,
+    "revision": "f8027fd0eaeea54caa13c31d31b9fdc459c38b49"
+  },
+  "paths": {
+    "raw_dir": "raw",
+    "conditions": {
+      "A": "conditions/A.jsonl",
+      "B": "conditions/B.jsonl",
+      "C": "conditions/C.jsonl",
+      "D": "conditions/D.jsonl",
+      "E": "conditions/E.jsonl"
+    },
+    "tokenizer": "tokenizer"
+  },
+  "condition_hashes": {
+    "A": "4695a15852b578cfa485a0e9b073ef6be5a9523fcf341ee3ae9800ad4d2cf5e3",
+    "B": "b643b1b72a1a3010a5443c8325d1e3e7b25293de107f0abc49a551dcf0e215a0",
+    "C": "7912fc2f2ceb332a878539fd559bdbbcbd50765604e5416a620c94558ab4c74c",
+    "D": "0274c1a6a030418738840b8eac099091d458406e1e343a2e8df13892a2959c9a",
+    "E": "62c35be63293364e2d20c6f26aba369c04a3174dbe6e71a266020d5c43f315f3"
+  },
+  "conditions": {
+    "A": {
+      "rows": 338,
+      "processed_tokens": 86528,
+      "nonpad_tokens": 86063,
+      "source_tokens": 85710,
+      "supervised_tokens": 43702,
+      "bos_tokens": 353,
+      "numeric_target_spans": 2239,
+      "numeric_target_tokens": 9026,
+      "unsupported_spans": 441,
+      "unsupported_target_tokens": 1886,
+      "masked_spans": 0,
+      "masked_target_tokens": 0,
+      "examples": 600,
+      "fragmented_examples": 315,
+      "padding_tokens": 465,
+      "padding_fraction": 0.005373982988165681,
+      "unsupported_fraction": 0.19696292987941044,
+      "subgroups": {
+        "probability|difficulty=3": {
+          "spans": 1232,
+          "unsupported": 312,
+          "masked": 0
+        },
+        "rule_chain|difficulty=2": {
+          "spans": 583,
+          "unsupported": 86,
+          "masked": 0
+        },
+        "rule_chain|difficulty=3": {
+          "spans": 424,
+          "unsupported": 43,
+          "masked": 0
+        }
+      }
+    },
+    "B": {
+      "rows": 350,
+      "processed_tokens": 89600,
+      "nonpad_tokens": 86082,
+      "source_tokens": 85710,
+      "supervised_tokens": 43702,
+      "bos_tokens": 372,
+      "numeric_target_spans": 2206,
+      "numeric_target_tokens": 9026,
+      "unsupported_spans": 379,
+      "unsupported_target_tokens": 1681,
+      "masked_spans": 0,
+      "masked_target_tokens": 0,
+      "examples": 600,
+      "fragmented_examples": 282,
+      "padding_tokens": 3518,
+      "padding_fraction": 0.03926339285714286,
+      "unsupported_fraction": 0.17180417044424298,
+      "subgroups": {
+        "probability|difficulty=3": {
+          "spans": 1200,
+          "unsupported": 286,
+          "masked": 0
+        },
+        "rule_chain|difficulty=2": {
+          "spans": 582,
+          "unsupported": 51,
+          "masked": 0
+        },
+        "rule_chain|difficulty=3": {
+          "spans": 424,
+          "unsupported": 42,
+          "masked": 0
+        }
+      }
+    },
+    "C": {
+      "rows": 450,
+      "processed_tokens": 115200,
+      "nonpad_tokens": 86310,
+      "source_tokens": 85710,
+      "supervised_tokens": 43702,
+      "bos_tokens": 600,
+      "numeric_target_spans": 2206,
+      "numeric_target_tokens": 9026,
+      "unsupported_spans": 0,
+      "unsupported_target_tokens": 0,
+      "masked_spans": 0,
+      "masked_target_tokens": 0,
+      "examples": 600,
+      "fragmented_examples": 0,
+      "padding_tokens": 28890,
+      "padding_fraction": 0.25078125,
+      "unsupported_fraction": 0.0,
+      "subgroups": {
+        "probability|difficulty=3": {
+          "spans": 1200,
+          "unsupported": 0,
+          "masked": 0
+        },
+        "rule_chain|difficulty=2": {
+          "spans": 582,
+          "unsupported": 0,
+          "masked": 0
+        },
+        "rule_chain|difficulty=3": {
+          "spans": 424,
+          "unsupported": 0,
+          "masked": 0
+        }
+      }
+    },
+    "D": {
+      "rows": 338,
+      "processed_tokens": 86528,
+      "nonpad_tokens": 86063,
+      "source_tokens": 85710,
+      "supervised_tokens": 41816,
+      "bos_tokens": 353,
+      "numeric_target_spans": 2239,
+      "numeric_target_tokens": 9026,
+      "unsupported_spans": 441,
+      "unsupported_target_tokens": 1886,
+      "masked_spans": 441,
+      "masked_target_tokens": 1886,
+      "examples": 600,
+      "fragmented_examples": 315,
+      "padding_tokens": 465,
+      "padding_fraction": 0.005373982988165681,
+      "unsupported_fraction": 0.19696292987941044,
+      "subgroups": {
+        "probability|difficulty=3": {
+          "spans": 1232,
+          "unsupported": 312,
+          "masked": 312
+        },
+        "rule_chain|difficulty=2": {
+          "spans": 583,
+          "unsupported": 86,
+          "masked": 86
+        },
+        "rule_chain|difficulty=3": {
+          "spans": 424,
+          "unsupported": 43,
+          "masked": 43
+        }
+      }
+    },
+    "E": {
+      "rows": 338,
+      "processed_tokens": 86528,
+      "nonpad_tokens": 86063,
+      "source_tokens": 85710,
+      "supervised_tokens": 41816,
+      "bos_tokens": 353,
+      "numeric_target_spans": 2239,
+      "numeric_target_tokens": 9026,
+      "unsupported_spans": 441,
+      "unsupported_target_tokens": 1886,
+      "masked_spans": 441,
+      "masked_target_tokens": 1886,
+      "examples": 600,
+      "fragmented_examples": 315,
+      "padding_tokens": 465,
+      "padding_fraction": 0.005373982988165681,
+      "unsupported_fraction": 0.19696292987941044,
+      "subgroups": {
+        "probability|difficulty=3": {
+          "spans": 1232,
+          "unsupported": 312,
+          "masked": 312
+        },
+        "rule_chain|difficulty=2": {
+          "spans": 583,
+          "unsupported": 86,
+          "masked": 86
+        },
+        "rule_chain|difficulty=3": {
+          "spans": 424,
+          "unsupported": 43,
+          "masked": 43
+        }
+      }
+    }
+  },
+  "example_lengths": {
+    "train": {
+      "min": 110,
+      "max": 170,
+      "mean": 143.85
+    },
+    "dev": {
+      "min": 110,
+      "max": 170,
+      "mean": 141.53333333333333
+    },
+    "test_id": {
+      "min": 112,
+      "max": 168,
+      "mean": 142.63333333333333
+    },
+    "test_ood_template": {
+      "min": 135,
+      "max": 170,
+      "mean": 152.01666666666668
+    },
+    "test_ood_length": {
+      "min": 163,
+      "max": 248,
+      "mean": 198.31666666666666
+    }
+  },
+  "optimizer_updates_per_epoch": 29,
+  "random_mask_seed": 20262118,
+  "random_mask_matching": [
+    {
+      "stratum": [
+        "probability",
+        3,
+        "answer",
+        3
+      ],
+      "candidate_spans": 8,
+      "masked_spans": 0,
+      "masked_tokens": 0
+    },
+    {
+      "stratum": [
+        "probability",
+        3,
+        "answer",
+        4
+      ],
+      "candidate_spans": 30,
+      "masked_spans": 3,
+      "masked_tokens": 12
+    },
+    {
+      "stratum": [
+        "probability",
+        3,
+        "answer",
+        5
+      ],
+      "candidate_spans": 42,
+      "masked_spans": 2,
+      "masked_tokens": 10
+    },
+    {
+      "stratum": [
+        "probability",
+        3,
+        "answer",
+        6
+      ],
+      "candidate_spans": 73,
+      "masked_spans": 8,
+      "masked_tokens": 48
+    },
+    {
+      "stratum": [
+        "probability",
+        3,
+        "answer",
+        7
+      ],
+      "candidate_spans": 62,
+      "masked_spans": 3,
+      "masked_tokens": 21
+    },
+    {
+      "stratum": [
+        "probability",
+        3,
+        "answer",
+        8
+      ],
+      "candidate_spans": 70,
+      "masked_spans": 12,
+      "masked_tokens": 96
+    },
+    {
+      "stratum": [
+        "probability",
+        3,
+        "answer",
+        9
+      ],
+      "candidate_spans": 16,
+      "masked_spans": 2,
+      "masked_tokens": 18
+    },
+    {
+      "stratum": [
+        "probability",
+        3,
+        "result",
+        1
+      ],
+      "candidate_spans": 16,
+      "masked_spans": 6,
+      "masked_tokens": 6
+    },
+    {
+      "stratum": [
+        "probability",
+        3,
+        "result",
+        2
+      ],
+      "candidate_spans": 20,
+      "masked_spans": 10,
+      "masked_tokens": 20
+    },
+    {
+      "stratum": [
+        "probability",
+        3,
+        "result",
+        3
+      ],
+      "candidate_spans": 103,
+      "masked_spans": 31,
+      "masked_tokens": 93
+    },
+    {
+      "stratum": [
+        "probability",
+        3,
+        "result",
+        4
+      ],
+      "candidate_spans": 183,
+      "masked_spans": 65,
+      "masked_tokens": 260
+    },
+    {
+      "stratum": [
+        "probability",
+        3,
+        "result",
+        5
+      ],
+      "candidate_spans": 393,
+      "masked_spans": 109,
+      "masked_tokens": 545
+    },
+    {
+      "stratum": [
+        "probability",
+        3,
+        "result",
+        6
+      ],
+      "candidate_spans": 70,
+      "masked_spans": 15,
+      "masked_tokens": 90
+    },
+    {
+      "stratum": [
+        "probability",
+        3,
+        "result",
+        7
+      ],
+      "candidate_spans": 63,
+      "masked_spans": 20,
+      "masked_tokens": 140
+    },
+    {
+      "stratum": [
+        "probability",
+        3,
+        "result",
+        8
+      ],
+      "candidate_spans": 68,
+      "masked_spans": 22,
+      "masked_tokens": 176
+    },
+    {
+      "stratum": [
+        "probability",
+        3,
+        "result",
+        9
+      ],
+      "candidate_spans": 15,
+      "masked_spans": 4,
+      "masked_tokens": 36
+    },
+    {
+      "stratum": [
+        "rule_chain",
+        2,
+        "answer",
+        1
+      ],
+      "candidate_spans": 9,
+      "masked_spans": 1,
+      "masked_tokens": 1
+    },
+    {
+      "stratum": [
+        "rule_chain",
+        2,
+        "answer",
+        2
+      ],
+      "candidate_spans": 88,
+      "masked_spans": 7,
+      "masked_tokens": 14
+    },
+    {
+      "stratum": [
+        "rule_chain",
+        2,
+        "answer",
+        3
+      ],
+      "candidate_spans": 91,
+      "masked_spans": 1,
+      "masked_tokens": 3
+    },
+    {
+      "stratum": [
+        "rule_chain",
+        2,
+        "answer",
+        4
+      ],
+      "candidate_spans": 7,
+      "masked_spans": 0,
+      "masked_tokens": 0
+    },
+    {
+      "stratum": [
+        "rule_chain",
+        2,
+        "result",
+        1
+      ],
+      "candidate_spans": 34,
+      "masked_spans": 5,
+      "masked_tokens": 5
+    },
+    {
+      "stratum": [
+        "rule_chain",
+        2,
+        "result",
+        2
+      ],
+      "candidate_spans": 198,
+      "masked_spans": 35,
+      "masked_tokens": 70
+    },
+    {
+      "stratum": [
+        "rule_chain",
+        2,
+        "result",
+        3
+      ],
+      "candidate_spans": 149,
+      "masked_spans": 33,
+      "masked_tokens": 99
+    },
+    {
+      "stratum": [
+        "rule_chain",
+        2,
+        "result",
+        4
+      ],
+      "candidate_spans": 7,
+      "masked_spans": 4,
+      "masked_tokens": 16
+    },
+    {
+      "stratum": [
+        "rule_chain",
+        3,
+        "answer",
+        1
+      ],
+      "candidate_spans": 2,
+      "masked_spans": 0,
+      "masked_tokens": 0
+    },
+    {
+      "stratum": [
+        "rule_chain",
+        3,
+        "answer",
+        2
+      ],
+      "candidate_spans": 31,
+      "masked_spans": 0,
+      "masked_tokens": 0
+    },
+    {
+      "stratum": [
+        "rule_chain",
+        3,
+        "answer",
+        3
+      ],
+      "candidate_spans": 66,
+      "masked_spans": 3,
+      "masked_tokens": 9
+    },
+    {
+      "stratum": [
+        "rule_chain",
+        3,
+        "answer",
+        4
+      ],
+      "candidate_spans": 7,
+      "masked_spans": 0,
+      "masked_tokens": 0
+    },
+    {
+      "stratum": [
+        "rule_chain",
+        3,
+        "result",
+        1
+      ],
+      "candidate_spans": 18,
+      "masked_spans": 3,
+      "masked_tokens": 3
+    },
+    {
+      "stratum": [
+        "rule_chain",
+        3,
+        "result",
+        2
+      ],
+      "candidate_spans": 120,
+      "masked_spans": 17,
+      "masked_tokens": 34
+    },
+    {
+      "stratum": [
+        "rule_chain",
+        3,
+        "result",
+        3
+      ],
+      "candidate_spans": 165,
+      "masked_spans": 19,
+      "masked_tokens": 57
+    },
+    {
+      "stratum": [
+        "rule_chain",
+        3,
+        "result",
+        4
+      ],
+      "candidate_spans": 15,
+      "masked_spans": 1,
+      "masked_tokens": 4
+    }
+  ],
+  "attention_policy": "causal; isolated original examples and independently split fragments",
+  "source_exposure_unit": "one pass over every tokenized training example including its EOS",
+  "mask_policy": "numeric target spans; whole-span matching by family, difficulty, target type and token length"
+}

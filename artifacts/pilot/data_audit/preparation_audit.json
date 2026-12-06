@@ -1,0 +1,326 @@
+{
+  "audit_sha256": "9c32d58122eb7a34377595cf72bed25f25442401b43c2ff9a74b8ea8a0cac3ed",
+  "checks": [
+    {
+      "check": "semantic_split_disjointness",
+      "detail": "",
+      "passed": true
+    },
+    {
+      "check": "test_ood_template_templates_held_out",
+      "detail": "",
+      "passed": true
+    },
+    {
+      "check": "test_ood_length_templates_held_out",
+      "detail": "",
+      "passed": true
+    },
+    {
+      "check": "exact_math_and_annotations",
+      "detail": "",
+      "passed": true
+    },
+    {
+      "check": "A_file_hash",
+      "detail": "",
+      "passed": true
+    },
+    {
+      "check": "A_complete_source_coverage",
+      "detail": "expected=85710, observed=85710; no duplication or dropped tails",
+      "passed": true
+    },
+    {
+      "check": "A_row_shapes",
+      "detail": "",
+      "passed": true
+    },
+    {
+      "check": "A_token_label_integrity",
+      "detail": "",
+      "passed": true
+    },
+    {
+      "check": "A_attention_isolation",
+      "detail": "",
+      "passed": true
+    },
+    {
+      "check": "A_dependency_visibility",
+      "detail": "",
+      "passed": true
+    },
+    {
+      "check": "B_file_hash",
+      "detail": "",
+      "passed": true
+    },
+    {
+      "check": "B_complete_source_coverage",
+      "detail": "expected=85710, observed=85710; no duplication or dropped tails",
+      "passed": true
+    },
+    {
+      "check": "B_row_shapes",
+      "detail": "",
+      "passed": true
+    },
+    {
+      "check": "B_token_label_integrity",
+      "detail": "",
+      "passed": true
+    },
+    {
+      "check": "B_attention_isolation",
+      "detail": "",
+      "passed": true
+    },
+    {
+      "check": "B_dependency_visibility",
+      "detail": "",
+      "passed": true
+    },
+    {
+      "check": "C_file_hash",
+      "detail": "",
+      "passed": true
+    },
+    {
+      "check": "C_complete_source_coverage",
+      "detail": "expected=85710, observed=85710; no duplication or dropped tails",
+      "passed": true
+    },
+    {
+      "check": "C_row_shapes",
+      "detail": "",
+      "passed": true
+    },
+    {
+      "check": "C_token_label_integrity",
+      "detail": "",
+      "passed": true
+    },
+    {
+      "check": "C_attention_isolation",
+      "detail": "",
+      "passed": true
+    },
+    {
+      "check": "C_dependency_visibility",
+      "detail": "",
+      "passed": true
+    },
+    {
+      "check": "D_file_hash",
+      "detail": "",
+      "passed": true
+    },
+    {
+      "check": "D_complete_source_coverage",
+      "detail": "expected=85710, observed=85710; no duplication or dropped tails",
+      "passed": true
+    },
+    {
+      "check": "D_row_shapes",
+      "detail": "",
+      "passed": true
+    },
+    {
+      "check": "D_token_label_integrity",
+      "detail": "",
+      "passed": true
+    },
+    {
+      "check": "D_attention_isolation",
+      "detail": "",
+      "passed": true
+    },
+    {
+      "check": "D_dependency_visibility",
+      "detail": "",
+      "passed": true
+    },
+    {
+      "check": "E_file_hash",
+      "detail": "",
+      "passed": true
+    },
+    {
+      "check": "E_complete_source_coverage",
+      "detail": "expected=85710, observed=85710; no duplication or dropped tails",
+      "passed": true
+    },
+    {
+      "check": "E_row_shapes",
+      "detail": "",
+      "passed": true
+    },
+    {
+      "check": "E_token_label_integrity",
+      "detail": "",
+      "passed": true
+    },
+    {
+      "check": "E_attention_isolation",
+      "detail": "",
+      "passed": true
+    },
+    {
+      "check": "E_dependency_visibility",
+      "detail": "",
+      "passed": true
+    },
+    {
+      "check": "D_inputs_equal_A",
+      "detail": "",
+      "passed": true
+    },
+    {
+      "check": "E_inputs_equal_A",
+      "detail": "",
+      "passed": true
+    },
+    {
+      "check": "D_E_exact_matched_mask_strata",
+      "detail": "",
+      "passed": true
+    },
+    {
+      "check": "E_masks_exactly_unsupported_targets",
+      "detail": "",
+      "passed": true
+    },
+    {
+      "check": "C_has_no_broken_dependencies",
+      "detail": "",
+      "passed": true
+    },
+    {
+      "check": "A_contains_experimental_signal",
+      "detail": "At least one annotated dependency must cross a boundary",
+      "passed": true
+    },
+    {
+      "check": "matched_optimizer_update_capacity",
+      "detail": "",
+      "passed": true
+    },
+    {
+      "check": "D_only_removes_supervision",
+      "detail": "",
+      "passed": true
+    },
+    {
+      "check": "E_only_removes_supervision",
+      "detail": "",
+      "passed": true
+    }
+  ],
+  "conditions": [
+    {
+      "active_solution_labels": 43702,
+      "condition": "A",
+      "condition_name": "Fixed token cuts",
+      "examples": 600,
+      "fragmented_example_fraction": 0.525,
+      "fragmented_examples": 315,
+      "masked_numeric_tokens": 0,
+      "mode": "pilot",
+      "numeric_target_tokens": 9026,
+      "padding_fraction": 0.005373982988165681,
+      "padding_tokens": 465,
+      "processed_tensor_slots": 86528,
+      "rows": 338,
+      "source_tokens": 85710,
+      "unsupported_numeric_token_fraction": 0.20895191668513183,
+      "unsupported_numeric_tokens": 1886
+    },
+    {
+      "active_solution_labels": 43702,
+      "condition": "B",
+      "condition_name": "Paragraph-aware cuts",
+      "examples": 600,
+      "fragmented_example_fraction": 0.47,
+      "fragmented_examples": 282,
+      "masked_numeric_tokens": 0,
+      "mode": "pilot",
+      "numeric_target_tokens": 9026,
+      "padding_fraction": 0.03926339285714286,
+      "padding_tokens": 3518,
+      "processed_tensor_slots": 89600,
+      "rows": 350,
+      "source_tokens": 85710,
+      "unsupported_numeric_token_fraction": 0.1862397518280523,
+      "unsupported_numeric_tokens": 1681
+    },
+    {
+      "active_solution_labels": 43702,
+      "condition": "C",
+      "condition_name": "Complete-example packing",
+      "examples": 600,
+      "fragmented_example_fraction": 0.0,
+      "fragmented_examples": 0,
+      "masked_numeric_tokens": 0,
+      "mode": "pilot",
+      "numeric_target_tokens": 9026,
+      "padding_fraction": 0.25078125,
+      "padding_tokens": 28890,
+      "processed_tensor_slots": 115200,
+      "rows": 450,
+      "source_tokens": 85710,
+      "unsupported_numeric_token_fraction": 0.0,
+      "unsupported_numeric_tokens": 0
+    },
+    {
+      "active_solution_labels": 41816,
+      "condition": "D",
+      "condition_name": "Fixed cuts + matched random mask",
+      "examples": 600,
+      "fragmented_example_fraction": 0.525,
+      "fragmented_examples": 315,
+      "masked_numeric_tokens": 1886,
+      "mode": "pilot",
+      "numeric_target_tokens": 9026,
+      "padding_fraction": 0.005373982988165681,
+      "padding_tokens": 465,
+      "processed_tensor_slots": 86528,
+      "rows": 338,
+      "source_tokens": 85710,
+      "unsupported_numeric_token_fraction": 0.20895191668513183,
+      "unsupported_numeric_tokens": 1886
+    },
+    {
+      "active_solution_labels": 41816,
+      "condition": "E",
+      "condition_name": "Fixed cuts + dependency mask",
+      "examples": 600,
+      "fragmented_example_fraction": 0.525,
+      "fragmented_examples": 315,
+      "masked_numeric_tokens": 1886,
+      "mode": "pilot",
+      "numeric_target_tokens": 9026,
+      "padding_fraction": 0.005373982988165681,
+      "padding_tokens": 465,
+      "processed_tensor_slots": 86528,
+      "rows": 338,
+      "source_tokens": 85710,
+      "unsupported_numeric_token_fraction": 0.20895191668513183,
+      "unsupported_numeric_tokens": 1886
+    }
+  ],
+  "config_hash": "1624d3626c0c9f8e00a0196a9c07c8ae13ea815cc7b932fb17f255e251532899",
+  "context_length": 256,
+  "dataset_fingerprint": "4430f4c4b4f8717c45d7918d23d524d7cd013841ed6780d32056a67878c08ce0",
+  "figures": [
+    "preparation_audit.png",
+    "preparation_audit.pdf"
+  ],
+  "interpretation": "Exact counts verify experimental treatments on the saved corpus. They are not trained-model results or evidence that an intervention improves accuracy.",
+  "manifest_sha256": "d515e1d678789f0ebe7097cf11b0f81da441b2c808aeb3df45df2afeb52409eb",
+  "mode": "pilot",
+  "model_performance_available": false,
+  "schema_version": 1,
+  "status": "audited_preparation_only",
+  "warnings": []
+}

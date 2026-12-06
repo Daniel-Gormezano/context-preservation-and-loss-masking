@@ -1,0 +1,6 @@
+mode,split,contrast,left,right,priority,effect,ci_low,ci_high,n_seeds,n_templates,n_examples,bootstrap_samples,ci_method,matched_seeds,excluded_left_seeds,excluded_right_seeds
+pilot,dev,C-A,C,A,primary,0.0,0.0,0.0,1,10,60,500,paired seed bootstrap + template-cluster/example bootstrap; conditional on one training seed,[17],[],[]
+pilot,dev,E-D,E,D,primary,0.0,0.0,0.0,1,10,60,500,paired seed bootstrap + template-cluster/example bootstrap; conditional on one training seed,[17],[],[]
+pilot,dev,B-A,B,A,secondary,0.0,0.0,0.0,1,10,60,500,paired seed bootstrap + template-cluster/example bootstrap; conditional on one training seed,[17],[],[]
+pilot,dev,E-A,E,A,secondary,0.0,0.0,0.0,1,10,60,500,paired seed bootstrap + template-cluster/example bootstrap; conditional on one training seed,[17],[],[]
+pilot,dev,C-E,C,E,secondary,0.0,0.0,0.0,1,10,60,500,paired seed bootstrap + template-cluster/example bootstrap; conditional on one training seed,[17],[],[]

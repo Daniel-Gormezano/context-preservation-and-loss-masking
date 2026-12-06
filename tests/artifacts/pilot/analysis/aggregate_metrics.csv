@@ -1,0 +1,6 @@
+mode,split,condition,condition_name,accuracy,ci_low,ci_high,n_seeds,n_templates,n_examples,bootstrap_samples,ci_method,format_valid_rate,step_accuracy
+pilot,dev,A,Fixed token cuts,0.0,0.0,0.0,1,10,60,500,paired seed bootstrap + template-cluster/example bootstrap; conditional on one training seed,0.9833333333333333,0.07051282051282051
+pilot,dev,B,Paragraph-aware cuts,0.0,0.0,0.0,1,10,60,500,paired seed bootstrap + template-cluster/example bootstrap; conditional on one training seed,0.85,0.057692307692307696
+pilot,dev,C,Complete-example packing,0.0,0.0,0.0,1,10,60,500,paired seed bootstrap + template-cluster/example bootstrap; conditional on one training seed,1.0,0.11538461538461539
+pilot,dev,D,Fixed cuts + matched random mask,0.0,0.0,0.0,1,10,60,500,paired seed bootstrap + template-cluster/example bootstrap; conditional on one training seed,0.9833333333333333,0.05128205128205128
+pilot,dev,E,Fixed cuts + dependency mask,0.0,0.0,0.0,1,10,60,500,paired seed bootstrap + template-cluster/example bootstrap; conditional on one training seed,1.0,0.07051282051282051

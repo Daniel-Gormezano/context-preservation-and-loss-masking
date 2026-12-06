@@ -1,0 +1,16 @@
+{
+  "condition": "A",
+  "decoding": "greedy",
+  "max_new_tokens": 256,
+  "mode": "pilot",
+  "model_fingerprint": "555e8276e7489983f12f4d204511e8df64df3ad6f280d20351a2629c656969a0",
+  "parser_version": "exact-answer-v1",
+  "prepared_config_hash": "1624d3626c0c9f8e00a0196a9c07c8ae13ea815cc7b932fb17f255e251532899",
+  "prepared_fingerprint": "4430f4c4b4f8717c45d7918d23d524d7cd013841ed6780d32056a67878c08ce0",
+  "seed": 17,
+  "signature": "11d13c5a2e52cc96dc2afd96db265fc72265e86b0f84b21dbc3587927a770914",
+  "source_sha256": "55183f0b6ad17cfec4f6e36e5745db4eb6081274d914c15e0290d9c66dea66c9",
+  "split": "dev",
+  "study_config_fingerprint": "4a0c5cbceff7292c70ff97ec511e462113db7361922f27d5ad5aed8209dd31a9",
+  "trained_model_fingerprint": "4feb72efbcaa1c1b8fc891eab060c9c0f192bd2cb75106390e8adf8c6e6582e4"
+}

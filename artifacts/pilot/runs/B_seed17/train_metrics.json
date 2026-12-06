@@ -1,0 +1,41 @@
+{
+  "accumulation_groups": 29,
+  "active_labels_per_epoch": 43702,
+  "active_labels_seen": 43702,
+  "completed": true,
+  "condition": "B",
+  "counter_note": "Source counts follow nonempty prepared source_ids; input counts include every tensor slot, including special tokens and padding.",
+  "device": "cuda",
+  "epochs_completed": 1,
+  "input_tokens_processed": 89600,
+  "loss_sum": 43177.15621948242,
+  "mean_loss_per_active_label": 0.9879903944781113,
+  "mode": "pilot",
+  "model_fingerprint": "b2a7b2055f06c050cdabc5117036b00716eedb4dd0b4791eeef906329680a976",
+  "nonpad_tokens_seen": 86082,
+  "normalization": "summed shifted CE / total active labels in each effective update group",
+  "optimizer_steps": 29,
+  "optimizer_updates_per_epoch": 29,
+  "padded_tokens_seen": 3518,
+  "per_epoch": [
+    {
+      "active_labels": 43702,
+      "epoch": 1,
+      "loss_sum": 43177.15621948242,
+      "nll": 0.9879903944781113,
+      "rows": 350
+    }
+  ],
+  "precision": "bf16",
+  "rows_seen": 350,
+  "schema_version": 1,
+  "seed": 17,
+  "source_passes_completed": 1,
+  "source_tokens_per_epoch": 85710,
+  "source_tokens_seen": 85710,
+  "status": "completed",
+  "total_parameters": 370504640,
+  "trainable_parameters": 8683520,
+  "training_nll": 0.9879903944781113,
+  "wall_seconds": 123.90124499300009
+}

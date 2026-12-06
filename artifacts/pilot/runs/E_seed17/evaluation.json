@@ -1,0 +1,66 @@
+{
+  "condition": "E",
+  "decoding": "greedy",
+  "max_new_tokens": 256,
+  "mode": "pilot",
+  "model_fingerprint": "b345abf009c58f3fcec4648e2e51760275f3661b158f2162571fb63c91e606fc",
+  "parser_version": "exact-answer-v1",
+  "prepared_condition_counts": {
+    "bos_tokens": 353,
+    "examples": 600,
+    "fragmented_examples": 315,
+    "masked_spans": 441,
+    "masked_target_tokens": 1886,
+    "nonpad_tokens": 86063,
+    "numeric_target_spans": 2239,
+    "numeric_target_tokens": 9026,
+    "padding_fraction": 0.005373982988165681,
+    "padding_tokens": 465,
+    "processed_tokens": 86528,
+    "rows": 338,
+    "source_tokens": 85710,
+    "subgroups": {
+      "probability|difficulty=3": {
+        "masked": 312,
+        "spans": 1232,
+        "unsupported": 312
+      },
+      "rule_chain|difficulty=2": {
+        "masked": 86,
+        "spans": 583,
+        "unsupported": 86
+      },
+      "rule_chain|difficulty=3": {
+        "masked": 43,
+        "spans": 424,
+        "unsupported": 43
+      }
+    },
+    "supervised_tokens": 41816,
+    "unsupported_fraction": 0.19696292987941044,
+    "unsupported_spans": 441,
+    "unsupported_target_tokens": 1886
+  },
+  "prepared_config_hash": "1624d3626c0c9f8e00a0196a9c07c8ae13ea815cc7b932fb17f255e251532899",
+  "prepared_fingerprint": "4430f4c4b4f8717c45d7918d23d524d7cd013841ed6780d32056a67878c08ce0",
+  "schema_version": 1,
+  "seed": 17,
+  "splits": {
+    "dev": {
+      "accuracy": 0.0,
+      "format_valid_rate": 1.0,
+      "generation_seconds": 320.03273562600043,
+      "generation_tokens": 3963,
+      "n_examples": 60,
+      "output_budget_capped_examples": 60,
+      "path": "predictions/dev.jsonl",
+      "signature": "41f5d0751e85a43e3235cc835fab1367dd021c44aaa6d3e3211fd4e3849b0d47",
+      "source_sha256": "55183f0b6ad17cfec4f6e36e5745db4eb6081274d914c15e0290d9c66dea66c9",
+      "step_accuracy": 0.07051282051282051,
+      "step_total": 156
+    }
+  },
+  "status": "completed",
+  "study_config_fingerprint": "4a0c5cbceff7292c70ff97ec511e462113db7361922f27d5ad5aed8209dd31a9",
+  "trained_model_fingerprint": "e29514bc88983e3554fa623974d2c79a51ecca66991003c8a2924ed80bc2472e"
+}

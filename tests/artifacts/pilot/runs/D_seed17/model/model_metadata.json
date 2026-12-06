@@ -1,0 +1,88 @@
+{
+  "config": {
+    "data": {
+      "examples_per_tutorial": 16,
+      "n_dev": 60,
+      "n_test_id": 60,
+      "n_test_ood_length": 60,
+      "n_test_ood_template": 60,
+      "n_train": 600,
+      "seed": 20261205
+    },
+    "evaluation": {
+      "batch_size": 1,
+      "bootstrap_samples": 500,
+      "max_new_tokens": 256,
+      "splits": [
+        "dev"
+      ]
+    },
+    "experiment": {
+      "conditions": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "mode": "pilot",
+      "name": "context-integrity",
+      "seeds": [
+        17
+      ]
+    },
+    "model": {
+      "backend": "hf",
+      "context_length": 256,
+      "hidden_size": 64,
+      "lora": {
+        "alpha": 32,
+        "dropout": 0.0,
+        "enabled": true,
+        "r": 16,
+        "target_modules": [
+          "q_proj",
+          "k_proj",
+          "v_proj",
+          "o_proj",
+          "gate_proj",
+          "up_proj",
+          "down_proj"
+        ]
+      },
+      "name": "HuggingFaceTB/SmolLM2-360M",
+      "num_attention_heads": 4,
+      "num_hidden_layers": 2,
+      "revision": "f8027fd0eaeea54caa13c31d31b9fdc459c38b49"
+    },
+    "output": {
+      "root": "/content/drive/MyDrive/ContextIntegrity/experiments/pilot"
+    },
+    "training": {
+      "batch_size": 2,
+      "checkpoint_every": 20,
+      "device": "cuda",
+      "epochs": 1,
+      "eval_every": 0,
+      "gradient_accumulation_steps": 8,
+      "learning_rate": 0.0002,
+      "max_grad_norm": 1.0,
+      "precision": "bf16",
+      "seed": 17,
+      "threads": 4,
+      "warmup_ratio": 0.1,
+      "weight_decay": 0.01
+    }
+  },
+  "model_info": {
+    "adapter": true,
+    "attention_implementation": "eager",
+    "backend": "hf",
+    "name": "HuggingFaceTB/SmolLM2-360M",
+    "requested_revision": "f8027fd0eaeea54caa13c31d31b9fdc459c38b49",
+    "resolved_revision": "f8027fd0eaeea54caa13c31d31b9fdc459c38b49",
+    "total_parameters": 370504640,
+    "trainable_parameters": 8683520
+  },
+  "schema_version": 1
+}

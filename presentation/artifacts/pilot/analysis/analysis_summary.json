@@ -1,0 +1,316 @@
+{
+  "aggregate_metrics": [
+    {
+      "accuracy": 0.0,
+      "bootstrap_samples": 500,
+      "ci_high": 0.0,
+      "ci_low": 0.0,
+      "ci_method": "paired seed bootstrap + template-cluster/example bootstrap; conditional on one training seed",
+      "condition": "A",
+      "condition_name": "Fixed token cuts",
+      "format_valid_rate": 0.9833333333333333,
+      "mode": "pilot",
+      "n_examples": 60,
+      "n_seeds": 1,
+      "n_templates": 10,
+      "split": "dev",
+      "step_accuracy": 0.07051282051282051
+    },
+    {
+      "accuracy": 0.0,
+      "bootstrap_samples": 500,
+      "ci_high": 0.0,
+      "ci_low": 0.0,
+      "ci_method": "paired seed bootstrap + template-cluster/example bootstrap; conditional on one training seed",
+      "condition": "B",
+      "condition_name": "Paragraph-aware cuts",
+      "format_valid_rate": 0.85,
+      "mode": "pilot",
+      "n_examples": 60,
+      "n_seeds": 1,
+      "n_templates": 10,
+      "split": "dev",
+      "step_accuracy": 0.057692307692307696
+    },
+    {
+      "accuracy": 0.0,
+      "bootstrap_samples": 500,
+      "ci_high": 0.0,
+      "ci_low": 0.0,
+      "ci_method": "paired seed bootstrap + template-cluster/example bootstrap; conditional on one training seed",
+      "condition": "C",
+      "condition_name": "Complete-example packing",
+      "format_valid_rate": 1.0,
+      "mode": "pilot",
+      "n_examples": 60,
+      "n_seeds": 1,
+      "n_templates": 10,
+      "split": "dev",
+      "step_accuracy": 0.11538461538461539
+    },
+    {
+      "accuracy": 0.0,
+      "bootstrap_samples": 500,
+      "ci_high": 0.0,
+      "ci_low": 0.0,
+      "ci_method": "paired seed bootstrap + template-cluster/example bootstrap; conditional on one training seed",
+      "condition": "D",
+      "condition_name": "Fixed cuts + matched random mask",
+      "format_valid_rate": 0.9833333333333333,
+      "mode": "pilot",
+      "n_examples": 60,
+      "n_seeds": 1,
+      "n_templates": 10,
+      "split": "dev",
+      "step_accuracy": 0.05128205128205128
+    },
+    {
+      "accuracy": 0.0,
+      "bootstrap_samples": 500,
+      "ci_high": 0.0,
+      "ci_low": 0.0,
+      "ci_method": "paired seed bootstrap + template-cluster/example bootstrap; conditional on one training seed",
+      "condition": "E",
+      "condition_name": "Fixed cuts + dependency mask",
+      "format_valid_rate": 1.0,
+      "mode": "pilot",
+      "n_examples": 60,
+      "n_seeds": 1,
+      "n_templates": 10,
+      "split": "dev",
+      "step_accuracy": 0.07051282051282051
+    }
+  ],
+  "available_conditions": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+  ],
+  "available_modes": [
+    "pilot"
+  ],
+  "completed_eval_count": 5,
+  "completed_run_count": 5,
+  "condition_identities": {
+    "A": "4695a15852b578cfa485a0e9b073ef6be5a9523fcf341ee3ae9800ad4d2cf5e3",
+    "B": "b643b1b72a1a3010a5443c8325d1e3e7b25293de107f0abc49a551dcf0e215a0",
+    "C": "7912fc2f2ceb332a878539fd559bdbbcbd50765604e5416a620c94558ab4c74c",
+    "D": "0274c1a6a030418738840b8eac099091d458406e1e343a2e8df13892a2959c9a",
+    "E": "62c35be63293364e2d20c6f26aba369c04a3174dbe6e71a266020d5c43f315f3"
+  },
+  "dataset_fingerprint": "4430f4c4b4f8717c45d7918d23d524d7cd013841ed6780d32056a67878c08ce0",
+  "expected_eval_count": 5,
+  "expected_run_count": 5,
+  "expected_seeds": [
+    17
+  ],
+  "expected_splits": [
+    "dev"
+  ],
+  "figures": [
+    "accuracy_by_condition.png",
+    "accuracy_by_condition.pdf",
+    "paired_effects.png",
+    "paired_effects.pdf",
+    "training_costs.png",
+    "training_costs.pdf"
+  ],
+  "matched_seeds": {
+    "dev": [
+      17
+    ]
+  },
+  "missing_conditions": [],
+  "missing_eval_cells": [],
+  "missing_run_cells": [],
+  "mode": "pilot",
+  "paired_effects": [
+    {
+      "bootstrap_samples": 500,
+      "ci_high": 0.0,
+      "ci_low": 0.0,
+      "ci_method": "paired seed bootstrap + template-cluster/example bootstrap; conditional on one training seed",
+      "contrast": "C-A",
+      "effect": 0.0,
+      "excluded_left_seeds": [],
+      "excluded_right_seeds": [],
+      "left": "C",
+      "matched_seeds": [
+        17
+      ],
+      "mode": "pilot",
+      "n_examples": 60,
+      "n_seeds": 1,
+      "n_templates": 10,
+      "priority": "primary",
+      "right": "A",
+      "split": "dev"
+    },
+    {
+      "bootstrap_samples": 500,
+      "ci_high": 0.0,
+      "ci_low": 0.0,
+      "ci_method": "paired seed bootstrap + template-cluster/example bootstrap; conditional on one training seed",
+      "contrast": "E-D",
+      "effect": 0.0,
+      "excluded_left_seeds": [],
+      "excluded_right_seeds": [],
+      "left": "E",
+      "matched_seeds": [
+        17
+      ],
+      "mode": "pilot",
+      "n_examples": 60,
+      "n_seeds": 1,
+      "n_templates": 10,
+      "priority": "primary",
+      "right": "D",
+      "split": "dev"
+    },
+    {
+      "bootstrap_samples": 500,
+      "ci_high": 0.0,
+      "ci_low": 0.0,
+      "ci_method": "paired seed bootstrap + template-cluster/example bootstrap; conditional on one training seed",
+      "contrast": "B-A",
+      "effect": 0.0,
+      "excluded_left_seeds": [],
+      "excluded_right_seeds": [],
+      "left": "B",
+      "matched_seeds": [
+        17
+      ],
+      "mode": "pilot",
+      "n_examples": 60,
+      "n_seeds": 1,
+      "n_templates": 10,
+      "priority": "secondary",
+      "right": "A",
+      "split": "dev"
+    },
+    {
+      "bootstrap_samples": 500,
+      "ci_high": 0.0,
+      "ci_low": 0.0,
+      "ci_method": "paired seed bootstrap + template-cluster/example bootstrap; conditional on one training seed",
+      "contrast": "E-A",
+      "effect": 0.0,
+      "excluded_left_seeds": [],
+      "excluded_right_seeds": [],
+      "left": "E",
+      "matched_seeds": [
+        17
+      ],
+      "mode": "pilot",
+      "n_examples": 60,
+      "n_seeds": 1,
+      "n_templates": 10,
+      "priority": "secondary",
+      "right": "A",
+      "split": "dev"
+    },
+    {
+      "bootstrap_samples": 500,
+      "ci_high": 0.0,
+      "ci_low": 0.0,
+      "ci_method": "paired seed bootstrap + template-cluster/example bootstrap; conditional on one training seed",
+      "contrast": "C-E",
+      "effect": 0.0,
+      "excluded_left_seeds": [],
+      "excluded_right_seeds": [],
+      "left": "C",
+      "matched_seeds": [
+        17
+      ],
+      "mode": "pilot",
+      "n_examples": 60,
+      "n_seeds": 1,
+      "n_templates": 10,
+      "priority": "secondary",
+      "right": "E",
+      "split": "dev"
+    }
+  ],
+  "prepared_config_hash": "1624d3626c0c9f8e00a0196a9c07c8ae13ea815cc7b932fb17f255e251532899",
+  "requested_conditions": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+  ],
+  "research_status": "not_run_in_this_report",
+  "schema_version": 2,
+  "split_identities": {
+    "dev": "55183f0b6ad17cfec4f6e36e5745db4eb6081274d914c15e0290d9c66dea66c9"
+  },
+  "status": "completed",
+  "study_config_fingerprint": "4a0c5cbceff7292c70ff97ec511e462113db7361922f27d5ad5aed8209dd31a9",
+  "training_integrity": {
+    "checks": [
+      {
+        "check": "matched_source_tokens_seen",
+        "passed": true,
+        "seed": 17,
+        "values": {
+          "A": 85710,
+          "B": 85710,
+          "C": 85710,
+          "D": 85710,
+          "E": 85710
+        }
+      },
+      {
+        "check": "matched_optimizer_steps",
+        "passed": true,
+        "seed": 17,
+        "values": {
+          "A": 29,
+          "B": 29,
+          "C": 29,
+          "D": 29,
+          "E": 29
+        }
+      },
+      {
+        "check": "matched_epochs_completed",
+        "passed": true,
+        "seed": 17,
+        "values": {
+          "A": 1,
+          "B": 1,
+          "C": 1,
+          "D": 1,
+          "E": 1
+        }
+      },
+      {
+        "check": "baseline_supervised_labels",
+        "passed": true,
+        "seed": 17,
+        "values": {
+          "A": 43702,
+          "B": 43702,
+          "C": 43702
+        }
+      },
+      {
+        "check": "D_E_supervised_labels",
+        "passed": true,
+        "seed": 17,
+        "values": {
+          "D": 41816,
+          "E": 41816
+        }
+      }
+    ],
+    "status": "verified",
+    "warnings": []
+  },
+  "warnings": [
+    "At least one interval is conditional on a single training seed and cannot quantify training-seed variability.",
+    "Some generation allowances were capped by context capacity. Prompts remained intact; counts are recorded per run."
+  ]
+}

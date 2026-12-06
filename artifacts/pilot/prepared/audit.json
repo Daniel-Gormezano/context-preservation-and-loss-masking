@@ -1,0 +1,363 @@
+{
+  "schema_version": 1,
+  "passed": true,
+  "checks": {
+    "semantic_split_disjointness": {
+      "passed": true,
+      "detail": ""
+    },
+    "test_ood_template_templates_held_out": {
+      "passed": true,
+      "detail": ""
+    },
+    "test_ood_length_templates_held_out": {
+      "passed": true,
+      "detail": ""
+    },
+    "exact_math_and_annotations": {
+      "passed": true,
+      "detail": ""
+    },
+    "A_file_hash": {
+      "passed": true,
+      "detail": ""
+    },
+    "A_complete_source_coverage": {
+      "passed": true,
+      "detail": "expected=85710, observed=85710; no duplication or dropped tails"
+    },
+    "A_row_shapes": {
+      "passed": true,
+      "detail": ""
+    },
+    "A_token_label_integrity": {
+      "passed": true,
+      "detail": ""
+    },
+    "A_attention_isolation": {
+      "passed": true,
+      "detail": ""
+    },
+    "A_dependency_visibility": {
+      "passed": true,
+      "detail": ""
+    },
+    "B_file_hash": {
+      "passed": true,
+      "detail": ""
+    },
+    "B_complete_source_coverage": {
+      "passed": true,
+      "detail": "expected=85710, observed=85710; no duplication or dropped tails"
+    },
+    "B_row_shapes": {
+      "passed": true,
+      "detail": ""
+    },
+    "B_token_label_integrity": {
+      "passed": true,
+      "detail": ""
+    },
+    "B_attention_isolation": {
+      "passed": true,
+      "detail": ""
+    },
+    "B_dependency_visibility": {
+      "passed": true,
+      "detail": ""
+    },
+    "C_file_hash": {
+      "passed": true,
+      "detail": ""
+    },
+    "C_complete_source_coverage": {
+      "passed": true,
+      "detail": "expected=85710, observed=85710; no duplication or dropped tails"
+    },
+    "C_row_shapes": {
+      "passed": true,
+      "detail": ""
+    },
+    "C_token_label_integrity": {
+      "passed": true,
+      "detail": ""
+    },
+    "C_attention_isolation": {
+      "passed": true,
+      "detail": ""
+    },
+    "C_dependency_visibility": {
+      "passed": true,
+      "detail": ""
+    },
+    "D_file_hash": {
+      "passed": true,
+      "detail": ""
+    },
+    "D_complete_source_coverage": {
+      "passed": true,
+      "detail": "expected=85710, observed=85710; no duplication or dropped tails"
+    },
+    "D_row_shapes": {
+      "passed": true,
+      "detail": ""
+    },
+    "D_token_label_integrity": {
+      "passed": true,
+      "detail": ""
+    },
+    "D_attention_isolation": {
+      "passed": true,
+      "detail": ""
+    },
+    "D_dependency_visibility": {
+      "passed": true,
+      "detail": ""
+    },
+    "E_file_hash": {
+      "passed": true,
+      "detail": ""
+    },
+    "E_complete_source_coverage": {
+      "passed": true,
+      "detail": "expected=85710, observed=85710; no duplication or dropped tails"
+    },
+    "E_row_shapes": {
+      "passed": true,
+      "detail": ""
+    },
+    "E_token_label_integrity": {
+      "passed": true,
+      "detail": ""
+    },
+    "E_attention_isolation": {
+      "passed": true,
+      "detail": ""
+    },
+    "E_dependency_visibility": {
+      "passed": true,
+      "detail": ""
+    },
+    "D_inputs_equal_A": {
+      "passed": true,
+      "detail": ""
+    },
+    "E_inputs_equal_A": {
+      "passed": true,
+      "detail": ""
+    },
+    "D_E_exact_matched_mask_strata": {
+      "passed": true,
+      "detail": ""
+    },
+    "E_masks_exactly_unsupported_targets": {
+      "passed": true,
+      "detail": ""
+    },
+    "C_has_no_broken_dependencies": {
+      "passed": true,
+      "detail": ""
+    },
+    "A_contains_experimental_signal": {
+      "passed": true,
+      "detail": "At least one annotated dependency must cross a boundary"
+    },
+    "matched_optimizer_update_capacity": {
+      "passed": true,
+      "detail": ""
+    },
+    "D_only_removes_supervision": {
+      "passed": true,
+      "detail": ""
+    },
+    "E_only_removes_supervision": {
+      "passed": true,
+      "detail": ""
+    }
+  },
+  "errors": [],
+  "counts": {
+    "A": {
+      "rows": 338,
+      "processed_tokens": 86528,
+      "nonpad_tokens": 86063,
+      "source_tokens": 85710,
+      "supervised_tokens": 43702,
+      "bos_tokens": 353,
+      "numeric_target_spans": 2239,
+      "numeric_target_tokens": 9026,
+      "unsupported_spans": 441,
+      "unsupported_target_tokens": 1886,
+      "masked_spans": 0,
+      "masked_target_tokens": 0,
+      "examples": 600,
+      "fragmented_examples": 315,
+      "padding_tokens": 465,
+      "padding_fraction": 0.005373982988165681,
+      "unsupported_fraction": 0.19696292987941044,
+      "subgroups": {
+        "probability|difficulty=3": {
+          "spans": 1232,
+          "unsupported": 312,
+          "masked": 0
+        },
+        "rule_chain|difficulty=2": {
+          "spans": 583,
+          "unsupported": 86,
+          "masked": 0
+        },
+        "rule_chain|difficulty=3": {
+          "spans": 424,
+          "unsupported": 43,
+          "masked": 0
+        }
+      }
+    },
+    "B": {
+      "rows": 350,
+      "processed_tokens": 89600,
+      "nonpad_tokens": 86082,
+      "source_tokens": 85710,
+      "supervised_tokens": 43702,
+      "bos_tokens": 372,
+      "numeric_target_spans": 2206,
+      "numeric_target_tokens": 9026,
+      "unsupported_spans": 379,
+      "unsupported_target_tokens": 1681,
+      "masked_spans": 0,
+      "masked_target_tokens": 0,
+      "examples": 600,
+      "fragmented_examples": 282,
+      "padding_tokens": 3518,
+      "padding_fraction": 0.03926339285714286,
+      "unsupported_fraction": 0.17180417044424298,
+      "subgroups": {
+        "probability|difficulty=3": {
+          "spans": 1200,
+          "unsupported": 286,
+          "masked": 0
+        },
+        "rule_chain|difficulty=2": {
+          "spans": 582,
+          "unsupported": 51,
+          "masked": 0
+        },
+        "rule_chain|difficulty=3": {
+          "spans": 424,
+          "unsupported": 42,
+          "masked": 0
+        }
+      }
+    },
+    "C": {
+      "rows": 450,
+      "processed_tokens": 115200,
+      "nonpad_tokens": 86310,
+      "source_tokens": 85710,
+      "supervised_tokens": 43702,
+      "bos_tokens": 600,
+      "numeric_target_spans": 2206,
+      "numeric_target_tokens": 9026,
+      "unsupported_spans": 0,
+      "unsupported_target_tokens": 0,
+      "masked_spans": 0,
+      "masked_target_tokens": 0,
+      "examples": 600,
+      "fragmented_examples": 0,
+      "padding_tokens": 28890,
+      "padding_fraction": 0.25078125,
+      "unsupported_fraction": 0.0,
+      "subgroups": {
+        "probability|difficulty=3": {
+          "spans": 1200,
+          "unsupported": 0,
+          "masked": 0
+        },
+        "rule_chain|difficulty=2": {
+          "spans": 582,
+          "unsupported": 0,
+          "masked": 0
+        },
+        "rule_chain|difficulty=3": {
+          "spans": 424,
+          "unsupported": 0,
+          "masked": 0
+        }
+      }
+    },
+    "D": {
+      "rows": 338,
+      "processed_tokens": 86528,
+      "nonpad_tokens": 86063,
+      "source_tokens": 85710,
+      "supervised_tokens": 41816,
+      "bos_tokens": 353,
+      "numeric_target_spans": 2239,
+      "numeric_target_tokens": 9026,
+      "unsupported_spans": 441,
+      "unsupported_target_tokens": 1886,
+      "masked_spans": 441,
+      "masked_target_tokens": 1886,
+      "examples": 600,
+      "fragmented_examples": 315,
+      "padding_tokens": 465,
+      "padding_fraction": 0.005373982988165681,
+      "unsupported_fraction": 0.19696292987941044,
+      "subgroups": {
+        "probability|difficulty=3": {
+          "spans": 1232,
+          "unsupported": 312,
+          "masked": 312
+        },
+        "rule_chain|difficulty=2": {
+          "spans": 583,
+          "unsupported": 86,
+          "masked": 86
+        },
+        "rule_chain|difficulty=3": {
+          "spans": 424,
+          "unsupported": 43,
+          "masked": 43
+        }
+      }
+    },
+    "E": {
+      "rows": 338,
+      "processed_tokens": 86528,
+      "nonpad_tokens": 86063,
+      "source_tokens": 85710,
+      "supervised_tokens": 41816,
+      "bos_tokens": 353,
+      "numeric_target_spans": 2239,
+      "numeric_target_tokens": 9026,
+      "unsupported_spans": 441,
+      "unsupported_target_tokens": 1886,
+      "masked_spans": 441,
+      "masked_target_tokens": 1886,
+      "examples": 600,
+      "fragmented_examples": 315,
+      "padding_tokens": 465,
+      "padding_fraction": 0.005373982988165681,
+      "unsupported_fraction": 0.19696292987941044,
+      "subgroups": {
+        "probability|difficulty=3": {
+          "spans": 1232,
+          "unsupported": 312,
+          "masked": 312
+        },
+        "rule_chain|difficulty=2": {
+          "spans": 583,
+          "unsupported": 86,
+          "masked": 86
+        },
+        "rule_chain|difficulty=3": {
+          "spans": 424,
+          "unsupported": 43,
+          "masked": 43
+        }
+      }
+    }
+  },
+  "dataset_fingerprint": "4430f4c4b4f8717c45d7918d23d524d7cd013841ed6780d32056a67878c08ce0",
+  "mode": "pilot"
+}

@@ -293,9 +293,9 @@ We evaluate the models using two complementary approaches. The first measures th
 
 **Teacher-forced numerical prediction.** We evaluate the original pretrained model and all five fine-tuned models using the same 60 previously unseen mathematical problems. Unlike independent solution generation, this approach provides the model with the correct information and preceding solution steps before asking it to predict the next token. This process, known as teacher forcing, allows us to evaluate how well the model predicts individual numerical results without allowing earlier mistakes to affect subsequent calculations. We measure this performance using numerical negative log-likelihood (NLL), which measures how much probability the model assigns to the correct numerical tokens. A lower NLL indicates that the model assigns greater probability to the correct values. Let $`\mathcal{N}_j`$ represent the positions of the numerical target tokens in example $`j`$. We calculate the average numerical negative log-likelihood across all evaluated numerical tokens as follows:
 
-```math
-\mathcal{L}_{\mathrm{numeric}}(\theta)=-\frac{\displaystyle\sum_j\sum_{t\in\mathcal{N}_j}\log p_\theta(x_{j,t}\mid x_{j,<t})}{\displaystyle\sum_j |\mathcal{N}_j|}.\quad (3)
-```
+$$
+\mathcal{L}_{\mathrm{numeric}}(\theta)=-\frac{\sum_{j}\sum_{t\in\mathcal{N}_j}\log p_\theta(x_{j,t}\mid x_{j,\lt t})}{\sum_{j}\lvert\mathcal{N}_j\rvert}.\quad (3)
+$$
 
 The test set contains 897 numerical target tokens, representing intermediate calculations and final answers. All six models are evaluated on the same numerical tokens and receive the same preceding information. To ensure consistency, each model is evaluated on a CPU using 32-bit floating-point precision (FP32). 
 

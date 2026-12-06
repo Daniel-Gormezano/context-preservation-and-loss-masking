@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "context-integrity-study"
+version = "1.0.0"
+description = "A controlled five-condition study of reasoning-example boundaries and unsupported-target masking"
+readme = "README.md"
+requires-python = ">=3.10,<3.14"
+license = {text = "MIT"}
+dependencies = []
+
+[project.optional-dependencies]
+train = ["torch==2.6.0", "transformers==4.53.3", "peft==0.17.1", "accelerate==1.10.1", "safetensors==0.5.3", "tokenizers==0.21.4"]
+analysis = ["numpy>=1.26,<3", "pandas>=2.2,<3", "matplotlib>=3.9,<4"]
+dev = ["pytest==8.4.1"]
+docs = ["reportlab>=4.2,<5", "python-docx>=1.1,<2"]
+
+[project.scripts]
+ci-study = "context_integrity.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+

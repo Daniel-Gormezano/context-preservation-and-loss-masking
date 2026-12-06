@@ -1,0 +1,3 @@
+# Install the package and the full training/analysis stack from the repository root.
+-e .[train,analysis]
+

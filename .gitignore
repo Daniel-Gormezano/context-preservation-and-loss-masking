@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ci-artifacts/
+*.egg-info/
+.DS_Store
+.env
+artifacts/*/runs/*/checkpoints/
+artifacts/*/runs/*/model/
+*.zip
+

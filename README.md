@@ -4,7 +4,7 @@
 Vanderbilt University  
 DS5690: Generative AI in Practice, Fall 2026
 
-[Research paper (PDF)](paper/DS5690_Final_Paper.pdf) · [Colab notebook](notebooks/run_study_colab.ipynb) · [Recorded presentation](presentation/Final_Presentation.mov)
+[Research paper (PDF)](paper/DS5690_Final_Paper.pdf) · [Colab notebook](notebooks/run_study_colab.ipynb) · [Recorded presentation]((https://youtu.be/9wtkpoBmc0w))
 
 ## Contents
 
